@@ -1,0 +1,11 @@
+[general]
+name=WASD Pan
+description=Enables WASD keyboard panning with configurable step size and toolbar toggle
+version=1.1
+qgisMinimumVersion=3.0
+author=Werner Marais
+email=
+about=Simple but useful plugin that adds stepped WASD panning to the map canvas.
+tags=navigation,pan,keyboard,wasd,map,move
+icon=icon.png
+category=Plugins
